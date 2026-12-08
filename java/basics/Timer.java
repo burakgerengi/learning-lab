@@ -25,7 +25,7 @@ public class Timer {
 
             if (i == 0) {
 
-                System.out.println("Time you've set is over!");
+                System.out.println("The time you've set is up!");
                 break;
             }
 

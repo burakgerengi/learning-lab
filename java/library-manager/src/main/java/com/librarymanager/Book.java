@@ -67,7 +67,7 @@ public class Book {
         System.out.println("Book ID: " + getBookId());
         System.out.println("Book Title: " + getTitle());
         System.out.println("Book Author: " + getAuthor());
-        System.out.println("Book Availablitiy: " + availability);
+        System.out.println("Book Availability: " + availability);
 
     }
 

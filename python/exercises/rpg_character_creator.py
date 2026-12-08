@@ -29,7 +29,7 @@ def create_character():
         name = input("Please type your character's name: ").strip()
 
         if len(name) == 0:
-            print("❌ Your character name must have a name.\n")
+            print("❌ Your character must have a name.\n")
         elif len(name) > 10:
             print("❌ Your character name can't be longer than 10 letters.\n")
         elif not name.isalpha():
@@ -46,16 +46,16 @@ def create_character():
     # stats input loop
     print("STAT ASSIGNMENT RULES:")
     print("  • You have 7 points to distribute")
-    print("  • Each stat must be between 1-4")
+    print("  • Each stat must be between 1 and 4")
     print("  • Strength + Intelligence + Charisma = 7")
     print()
     print("Example: Strength=3, Intelligence=2, Charisma=2")
     print()
 
     while True:
-        strength = input("Assign value to STRENGTH (1-4): ")
-        intelligence = input("Assign value to INTELLIGENCE (1-4): ")
-        charisma = input("Assign value to CHARISMA (1-4): ")
+        strength = input("Assign a value to STRENGTH (1-4): ")
+        intelligence = input("Assign a value to INTELLIGENCE (1-4): ")
+        charisma = input("Assign a value to CHARISMA (1-4): ")
 
         try:
             strength, intelligence, charisma = map(

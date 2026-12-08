@@ -64,7 +64,7 @@ def get_poems():
 
     for _ in range(number_of_poems):
         print(
-            "\nPlease import your poem (use '/' to separate lines): \n(e.g. My Love Deniz/Your are the love of my life/the one and only star/I can look up in the sky/That's how I find my way/Stargazing with tear in my eyes)"
+            "\nPlease import your poem (use '/' to separate lines): \n(e.g. My Love Deniz/You are the love of my life/the one and only star/I can look up in the sky/That's how I find my way/Stargazing with tears in my eyes)"
         )
         while True:
             a = input()

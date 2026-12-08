@@ -36,7 +36,7 @@ class DoublyLinkedList:
                 current = current.next
 
     def delete(self, key):
-        if self.head == None and self.tail == None:
+        if self.head is None and self.tail is None:
             print("List is empty.")
             return
         elif self.head.data == key and self.tail.data == key:

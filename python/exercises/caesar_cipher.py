@@ -29,7 +29,7 @@ def get_text():
 
 def get_shift():
     while True:
-        shift_input = input("Please input the value of shift (1-25): ")
+        shift_input = input("Please input the shift value (1-25): ")
         clear_terminal()
         if shift_input.isdigit():
             shift = int(shift_input)
@@ -52,7 +52,7 @@ def caesar(text, shift, mode):
             break
 
         else:
-            print('Please only type the letters "D" and "E": ')
+            print('Please only type either "D" or "E": ')
 
     mode_name = "decrypting" if shift < 0 else "encrypting"
     effective_shift = abs(shift)

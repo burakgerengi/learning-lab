@@ -7,7 +7,7 @@ class Stack:
         if not len(self.items) == self.max_size:
             self.items.append(item)
 
-    def pop(self) -> None:
+    def pop(self):
         if len(self.items):
             return self.items.pop()
         return None

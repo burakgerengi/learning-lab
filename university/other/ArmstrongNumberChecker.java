@@ -6,7 +6,7 @@ public class ArmstrongNumberChecker {
         Scanner sc = new Scanner(System.in);
 
         // sayi al
-        System.out.println("bir sayi giriniz: ");
+        System.out.println("bir sayı giriniz: ");
         int asilSayi = sc.nextInt();
         sc.close();
         int basamakSayisi = Integer.toString(asilSayi).length();
@@ -26,9 +26,9 @@ public class ArmstrongNumberChecker {
 
         System.out.println("-> " + toplam);
         if (toplam == asilSayi) {
-            System.out.println("sayi armstrong sayisidir.");
+            System.out.println("sayı Armstrong sayısıdır.");
         } else {
-            System.out.println("sayi armstrong sayisi degildir.");
+            System.out.println("sayı Armstrong sayısı değildir.");
         }
     }
 }

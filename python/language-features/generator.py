@@ -11,5 +11,5 @@ gen_values_obj = gen_values()
 print(next(gen_values_obj))  # returns 1
 
 for _ in gen_values_obj:
-    print(_)  # prints 2 & 3, you don't need to type next()
+    print(_)  # prints 2 and 3 without an explicit call to next()
     # exits the loop automatically

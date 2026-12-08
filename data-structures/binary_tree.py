@@ -10,7 +10,7 @@ class BinaryTree:
         self.root = None
 
     def insert(self, data):
-        if self.root == None:
+        if self.root is None:
             self.root = Node(data)
         else:
             temp_list = [self.root]
@@ -52,6 +52,6 @@ class BinaryTree:
         traversal_list = self.in_order_traversal()
         return max(traversal_list)
 
-    def fin_min(self):
+    def find_min(self):
         traversal_list = self.in_order_traversal()
         return min(traversal_list)

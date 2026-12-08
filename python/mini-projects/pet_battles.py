@@ -12,7 +12,7 @@ class WrongNamingError(Exception):
 
 class GenderError(Exception):
     def __str__(self) -> str:
-        return "Your selection is only limited to: 1, 2, 3."
+        return "Your selection is limited to 1, 2, or 3."
 
 
 class Human:
@@ -78,10 +78,10 @@ class Human:
                         print(f"{pet_of_user.name} is your new buddy now!")
 
                     case "no":
-                        print("You refused to pet.")
+                        print("You declined to adopt the pet.")
 
                     case _:
-                        print("Invalid chocice.")
+                        print("Invalid choice.")
 
             case False:
                 user_choice_pet_not_found = input(
@@ -93,7 +93,7 @@ class Human:
                     case "no":
                         main_menu()
                     case _:
-                        print("Invalid chocice.")
+                        print("Invalid choice.")
 
 
 class Pet:
@@ -161,7 +161,7 @@ def get_gender_from_user() -> str:
                     return "Other"
 
                 case _:
-                    print("Invalid chocice.")
+                    print("Invalid choice.")
 
             if not gender_from_user == ["1", "2", "3"]:
                 raise GenderError
@@ -203,7 +203,7 @@ def main_menu():
             exit()
 
         case _:
-            print("Invalid chocice.")
+            print("Invalid choice.")
 
 
 def main():

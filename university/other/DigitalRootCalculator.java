@@ -7,7 +7,7 @@ public class DigitalRootCalculator {
         Scanner sc = new Scanner(System.in);
 
         // sayi al
-        System.out.println("bir sayi giriniz: ");
+        System.out.println("bir sayı giriniz: ");
         long sayi = Math.abs((long) sc.nextInt());
         sc.close();
 

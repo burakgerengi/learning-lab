@@ -40,7 +40,7 @@ class RandomSound:
         initialize the pygame audio mixer.
 
         Returns:
-            true if initialization succeeds, otherwise false.
+            True if initialization succeeds, otherwise False.
         """
 
         if self._mixer_initialized:
@@ -49,7 +49,7 @@ class RandomSound:
         try:
             print("Initializing the sound mixer...")
             mixer.init()
-            print("Initializing successful.")
+            print("Initialization successful.")
 
         except PygameError as error:
             print(f"Audio initialization failed: {error}")
@@ -96,7 +96,7 @@ class RandomSound:
 
             else:
                 raise FileNotFoundError(
-                    "No files found matching the format, read the manual if needed."
+                    "No files found matching the format. Read the manual if needed."
                 )
 
         except FileNotFoundError as e:
@@ -105,6 +105,7 @@ class RandomSound:
 
     def random_selection(self, lst: list):
         """select a random audio file to play.
+
         Args:
             lst: list of audio files.
         """

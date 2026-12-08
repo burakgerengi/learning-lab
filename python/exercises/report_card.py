@@ -1,7 +1,7 @@
 # TODO get the number of lessons
 # TODO get the lesson name
-# TODO get the number of lessons hours
-# TODO get the number of score
+# TODO get the number of lesson hours
+# TODO get the score
 
 lessons = []
 
@@ -22,7 +22,7 @@ def get_the_number_of_lessons():
             print("Invalid input. Please enter a number.")
 
 
-def get_the_number_of_lesson_name():
+def get_lesson_name():
 
     while True:
         lesson_name = input("Please input the lesson name: ")
@@ -45,16 +45,16 @@ def get_the_number_of_lesson_hours():
             print("Invalid input. Please enter a number.")
 
 
-def get_the_number_of_score():
+def get_score():
     while True:
 
         try:
-            score = int(input("Please input the number of score: "))
+            score = int(input("Please enter the score: "))
             if score >= 0:
                 return score
 
             else:
-                print("Invalid input. Please enter a positive number, or a zero.")
+                print("Invalid input. Please enter a positive number or zero.")
 
         except ValueError:
             print("Invalid input. Please enter a number.")
@@ -63,9 +63,9 @@ def get_the_number_of_score():
 def main():
     lesson = []
     number_of_lessons = get_the_number_of_lessons()
-    lesson_name = get_the_number_of_lesson_name()
+    lesson_name = get_lesson_name()
     lesson_hours = get_the_number_of_lesson_hours()
-    score = get_the_number_of_score()
+    score = get_score()
 
     lesson.append(lesson_name)
     lesson.append(lesson_hours)

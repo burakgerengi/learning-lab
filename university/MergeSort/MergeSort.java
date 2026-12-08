@@ -60,68 +60,68 @@ class MergeSort
   }
 
   static void
-  mergeSort (int[] arr, int starting_index, int ending_index)
+  mergeSort (int[] arr, int startingIndex, int endingIndex)
   {
 
-    if (starting_index < ending_index)
+    if (startingIndex < endingIndex)
       {
 
-        int middle_index = (starting_index + ending_index) / 2;
+        int middleIndex = (startingIndex + endingIndex) / 2;
 
-        mergeSort (arr, starting_index, middle_index);
-        mergeSort (arr, middle_index + 1, ending_index);
+        mergeSort (arr, startingIndex, middleIndex);
+        mergeSort (arr, middleIndex + 1, endingIndex);
 
-        merge (arr, starting_index, middle_index, ending_index);
+        merge (arr, startingIndex, middleIndex, endingIndex);
       }
   }
 
   static void
-  merge (int[] arr, int starting_index, int middle_index, int ending_index)
+  merge (int[] arr, int startingIndex, int middleIndex, int endingIndex)
   {
 
     // rename for a better understanding of the code
-    int left_end_index = middle_index;
-    int right_end_index = ending_index;
+    int leftEndIndex = middleIndex;
+    int rightEndIndex = endingIndex;
 
     // init arrays
-    int[] leftArray = new int[left_end_index - starting_index + 2];
-    int[] rightArray = new int[right_end_index - middle_index + 1];
+    int[] leftArray = new int[leftEndIndex - startingIndex + 2];
+    int[] rightArray = new int[rightEndIndex - middleIndex + 1];
 
     // set sentinel_values
     int SENTINEL_VALUE = 999999999;
 
-    leftArray[left_end_index - starting_index + 1] = SENTINEL_VALUE;
-    rightArray[right_end_index - middle_index] = SENTINEL_VALUE;
+    leftArray[leftEndIndex - startingIndex + 1] = SENTINEL_VALUE;
+    rightArray[rightEndIndex - middleIndex] = SENTINEL_VALUE;
 
     // place values inside the left array
-    for (int i = starting_index, counter = 0; i <= left_end_index; i++, counter++)
+    for (int i = startingIndex, counter = 0; i <= leftEndIndex; i++, counter++)
       {
         leftArray[counter] = arr[i];
       }
 
     // place values inside the right array
-    for (int i = left_end_index + 1, counter = 0; i <= right_end_index; i++, counter++)
+    for (int i = leftEndIndex + 1, counter = 0; i <= rightEndIndex; i++, counter++)
       {
         rightArray[counter] = arr[i];
       }
 
     // init counters for each array
-    int left_counter = 0;
-    int right_counter = 0;
+    int leftCounter = 0;
+    int rightCounter = 0;
 
     // now actually merge
-    for (int counter = starting_index; counter <= ending_index; counter++)
+    for (int counter = startingIndex; counter <= endingIndex; counter++)
       {
-        if (leftArray[left_counter] >= rightArray[right_counter])
+        if (leftArray[leftCounter] >= rightArray[rightCounter])
           {
-            arr[counter] = rightArray[right_counter];
-            right_counter += 1;
+            arr[counter] = rightArray[rightCounter];
+            rightCounter += 1;
           }
 
         else
           {
-            arr[counter] = leftArray[left_counter];
-            left_counter += 1;
+            arr[counter] = leftArray[leftCounter];
+            leftCounter += 1;
           }
       }
   }

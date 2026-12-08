@@ -34,7 +34,7 @@ import os
 
 
 def get_patient_input():
-    """Get patient information from user with validation."""
+    """Get patient information from the user with validation."""
 
     print("\n" + "-" * 50)
     print("ADD NEW PATIENT RECORD")

@@ -46,7 +46,7 @@ public class Calculator {
                     break;
 
                 case "2":
-                    System.out.println("Let's substract some numbers!");
+                    System.out.println("Let's subtract some numbers!");
 
                     result = num1 - num2;
                     System.out.println(result);
@@ -77,7 +77,7 @@ public class Calculator {
                     break;
 
                 default:
-                    System.out.println("No options found... Maybe wrong key pressed?");
+                    System.out.println("No options found... Maybe you pressed the wrong key?");
             }
 
         }

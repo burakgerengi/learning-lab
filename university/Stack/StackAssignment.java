@@ -64,7 +64,7 @@ public class StackAssignment
                         if (matches (top, ch))
                             {
                                 stack.pop ();
-                                matchedPairs++; 
+                                matchedPairs++;
                             }
 
                         else
